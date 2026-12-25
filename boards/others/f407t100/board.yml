@@ -1,0 +1,6 @@
+board:
+  name: f407t100
+  full_name: Puzhong F407 T100 Development Board
+  vendor: others
+  socs:
+    - name: stm32f407xx

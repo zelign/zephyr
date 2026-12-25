@@ -1,0 +1,18 @@
+identifier: f407t100
+name: Puzhong F407 T100 Development Board
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+ram: 192
+flash: 1024
+supported:
+  - eeprom
+  - gpio
+  - i2c
+  - rtc
+  - sdhc
+  - spi
+  - uart
+  - usb_device
